@@ -1,0 +1,1 @@
+[WordPress.org](https://wordpress.org/plugins/wp-reset-filters/) · [Releases](https://github.com/stuttter/wp-reset-filters/releases) · [Issues](https://github.com/stuttter/wp-reset-filters/issues) · [Support](https://wordpress.org/support/plugin/wp-reset-filters/)
